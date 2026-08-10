@@ -1,0 +1,42 @@
+.transcript {
+  width: 100%;
+  min-height: 80px;
+  padding: 1rem 1.25rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.transcript-line {
+  margin-bottom: 0.75rem;
+}
+
+.transcript-line:last-child {
+  margin-bottom: 0;
+}
+
+.transcript-line .label {
+  display: inline-block;
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 0.25rem;
+  font-family: var(--mono);
+}
+
+.transcript-line.user .label { color: var(--cyan); }
+.transcript-line.aura .label { color: var(--accent); }
+
+.transcript-line p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: var(--text);
+}
+
+.transcript-placeholder {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  text-align: center;
+  padding: 0.5rem 0;
+}
